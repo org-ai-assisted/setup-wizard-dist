@@ -1,3 +1,9 @@
+setup-wizard-dist (3:13.7-1) unstable; urgency=medium
+
+  * New upstream version (local package).
+
+ -- Patrick Schleizer <adrelanos@whonix.org>  Fri, 04 Dec 2026 14:37:58 +0000
+
 setup-wizard-dist (3:13.6-1) unstable; urgency=medium
 
   * New upstream version (local package).
