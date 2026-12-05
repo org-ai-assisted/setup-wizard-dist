@@ -38,18 +38,18 @@ setup-dist:
 
         disclaimer_page_two:
             <p><b>Important Information About This Operating System (OS) Part 2/2</b></p>
-            <p>DISCLAIMER OF WARRANTY.<br />
-            .<br />
+            <p>DISCLAIMER OF WARRANTY.<br>
+            .<br>
             THE PROGRAM IS PROVIDED WITHOUT ANY WARRANTIES, WHETHER EXPRESSED OR IMPLIED,
             INCLUDING, WITHOUT LIMITATION, IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR
             PURPOSE, NON-INFRINGEMENT, TITLE AND MERCHANTABILITY.  THE PROGRAM IS BEING
             DELIVERED OR MADE AVAILABLE "AS IS", "WITH ALL FAULTS" AND WITHOUT WARRANTY OR
             REPRESENTATION.  THE ENTIRE RISK AS TO THE QUALITY AND PERFORMANCE OF THE
             PROGRAM IS WITH YOU.  SHOULD THE PROGRAM PROVE DEFECTIVE, YOU ASSUME THE COST OF
-            ALL NECESSARY SERVICING, REPAIR OR CORRECTION.<br />
-            .<br />
-            LIMITATION OF LIABILITY.<br />
-            .<br />
+            ALL NECESSARY SERVICING, REPAIR OR CORRECTION.<br>
+            .<br>
+            LIMITATION OF LIABILITY.<br>
+            .<br>
             UNDER NO CIRCUMSTANCES SHALL ANY COPYRIGHT HOLDER OR ITS AFFILIATES, OR ANY
             OTHER PARTY WHO MODIFIES AND/OR CONVEYS THE PROGRAM AS PERMITTED ABOVE, BE
             LIABLE TO YOU, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, FOR ANY
@@ -60,18 +60,18 @@ setup-dist:
             INACCURATE OR LOSSES SUSTAINED BY YOU OR THIRD PARTIES OR A FAILURE OF THE
             PROGRAM TO OPERATE WITH ANY OTHER PROGRAMS), WHETHER OR NOT ANY COPYRIGHT HOLDER
             OR SUCH OTHER PARTY RECEIVES NOTICE OF ANY SUCH DAMAGES AND WHETHER OR NOT SUCH
-            DAMAGES COULD HAVE BEEN FORESEEN.<br />
-            .<br />
-            INDEMNIFICATION.<br />
-            .<br />
+            DAMAGES COULD HAVE BEEN FORESEEN.<br>
+            .<br>
+            INDEMNIFICATION.<br>
+            .<br>
             IF YOU CONVEY A COVERED WORK AND AGREE WITH ANY RECIPIENT
             OF THAT COVERED WORK THAT YOU WILL ASSUME ANY LIABILITY FOR THAT COVERED WORK,
             YOU HEREBY AGREE TO INDEMNIFY, DEFEND AND HOLD HARMLESS THE OTHER LICENSORS AND
             AUTHORS OF THAT COVERED WORK FOR ANY DAMAGES, DEMANDS, CLAIMS, LOSSES, CAUSES OF
             ACTION, LAWSUITS, JUDGMENTS EXPENSES (INCLUDING WITHOUT LIMITATION REASONABLE
             ATTORNEYS FEES AND EXPENSES) OR ANY OTHER LIABILITY ARISING FROM, RELATED TO OR
-            IN CONNECTION WITH YOUR ASSUMPTIONS OF LIABILITY.<br />
-            <br />
+            IN CONNECTION WITH YOUR ASSUMPTIONS OF LIABILITY.<br>
+            <br>
             If the disclaimer of warranty and limitation of liability provided
             above cannot be given local legal effect according to their terms,
             reviewing courts shall apply local law that most closely approximates
@@ -107,18 +107,18 @@ setup-dist:
           <p>Click the "OK" button to run <code>systemcheck</code>.</p>
 
         first_use_notice:
-            <p>Welcome to This OS-Gateway!<br />
-            <br />
-            This is NOT a personal work station for your own private activities! So please do NOT use This OS-Gateway for any purpose other than configuring Tor and This OS.<br />
-            <br />
-            The more you learn about This OS and anonymity, the safer you can become. Reading This OS documentation is recommended.<br />
-            <br />
-            If your host has little RAM, you are advised to reduce This OS-Gateway RAM to 256 MB. No graphical desktop environment will be started in that case. A This OS-Gateway without graphical desktop environment works as good as one with, but it is not as convenient. If you want, you can start a graphical desktop environment by toggling how much RAM is available to This OS-Gateway.<br />
-            <br />
+            <p>Welcome to This OS-Gateway!<br>
+            <br>
+            This is NOT a personal work station for your own private activities! So please do NOT use This OS-Gateway for any purpose other than configuring Tor and This OS.<br>
+            <br>
+            The more you learn about This OS and anonymity, the safer you can become. Reading This OS documentation is recommended.<br>
+            <br>
+            If your host has little RAM, you are advised to reduce This OS-Gateway RAM to 256 MB. No graphical desktop environment will be started in that case. A This OS-Gateway without graphical desktop environment works as good as one with, but it is not as convenient. If you want, you can start a graphical desktop environment by toggling how much RAM is available to This OS-Gateway.<br>
+            <br>
             Documentation about this feature can be found in
-            <a href=https://www.whonix.org/wiki/Desktop>https://www.whonix.org/wiki/Desktop</a>.<br />
-            <br />
-            If you want to <u>change the keyboard layout</u> from the default "us" to something else&#58;<br />
-            <br />
+            <a href=https://www.whonix.org/wiki/Desktop>https://www.whonix.org/wiki/Desktop</a>.<br>
+            <br>
+            If you want to <u>change the keyboard layout</u> from the default "us" to something else&#58;<br>
+            <br>
             <b>LXQt&#58;</b>
             <blockquote>Applications -> Accessories -> Featherpad -> type XKB_DEFAULT_LAYOUT=zz replacing zz with your language code -> save to ~/.config/labwc/environment -> in a terminal, run <code>labwc --reconfigure</code></blockquote></p>
